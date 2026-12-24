@@ -1,0 +1,59 @@
+# Dart / Flutter generated files
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+
+# Generated code
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+
+# Flutter test coverage
+coverage/
+
+# Android generated files
+android/.gradle/
+android/local.properties
+android/key.properties
+android/**/build/
+android/app/debug
+android/app/profile
+android/app/release
+
+# iOS generated files
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/ephemeral/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/ServiceDefinitions.json
+
+# macOS generated files
+macos/Flutter/GeneratedPluginRegistrant.swift
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Windows generated files
+windows/flutter/ephemeral/
+windows/flutter/generated_plugin_registrant.dart
+windows/flutter/generated_plugins.cmake
+windows/flutter/CMakeFiles/
+windows/build/

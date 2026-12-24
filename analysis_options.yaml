@@ -1,0 +1,42 @@
+
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+    - windows/**
+    - linux/**
+
+  errors:
+    deprecated_member_use: warning
+    unused_import: warning
+    unused_local_variable: warning
+
+linter:
+  rules:
+    # Code quality
+    always_declare_return_types: true
+    avoid_print: true
+    avoid_unnecessary_containers: true
+    cancel_subscriptions: true
+    close_sinks: true
+    directives_ordering: true
+    prefer_const_constructors: true
+    prefer_const_declarations: true
+    prefer_final_fields: true
+    prefer_final_locals: true
+    require_trailing_commas: true
+
+    # Flutter UI
+    use_key_in_widget_constructors: true
+    sized_box_for_whitespace: true
+    use_build_context_synchronously: true
+
+    # Maintainability
+    avoid_empty_else: true
+    avoid_unused_constructor_parameters: true
+    unnecessary_lambdas: true
+    prefer_single_quotes: true
